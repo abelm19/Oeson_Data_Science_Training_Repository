@@ -1,4 +1,4 @@
-# Average Monthly Temprature Prediction
+# Average Monthly Temprature Anomaly Prediction Using Prophet
 
 An end-to-end time series machine learning project aiming to predict future monthly temprature anomalies based on historical data. It covers data analysis, model training, evaluation, and deployment on streamlit for live interaction
 
