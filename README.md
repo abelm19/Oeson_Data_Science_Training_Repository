@@ -86,5 +86,5 @@ pip install -r requirements.txt
 
 Abel Metek
 
-[LinkedIn](https://www.linkedin.com/in/abelmetek/)
-[GitHub](https://github.com/abelm19)
+- [LinkedIn](https://www.linkedin.com/in/abelmetek/)
+- [GitHub](https://github.com/abelm19)
