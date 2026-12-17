@@ -1,6 +1,6 @@
 # Average Monthly Temprature Anomaly Prediction Using Prophet
 
-An end-to-end time series machine learning project aiming to predict future monthly temprature anomalies based on historical data. It covers data analysis, model training, evaluation, and deployment on streamlit for live interaction
+An end-to-end time series machine learning project aiming to predict future monthly temprature anomalies based on historical data. It covers data analysis, model training, evaluation, and deployment on streamlit for live interaction.
 
 ## Live Demo
 
@@ -8,7 +8,7 @@ An end-to-end time series machine learning project aiming to predict future mont
 
 ## Problem Statement
 
-Predicting future monthly temprature anomalies can be a useful way of understanding climate change, benefit for agricultural workers and planners, as well as energy planning. So given in this project we have historical temprature anomalies starting from 1880's and it is related to a reference baseline (for eg. 20th centrury average).
+Predicting future monthly temprature anomalies can be a useful way to understanding long-term climate change, also benefit agricultural workers and planners, as well as supoort energy planning. So given in this project we have historical temprature anomalies starting from 1880's and it is related to a reference baseline (for eg. 20th centrury average). (Temprature anomalies here refers to the difference between observed average temprature compared against a reference baseline).
 
 ## DataSet
 
@@ -32,7 +32,6 @@ The DataSet can be found here: (https://github.com/abelm19/Oeson_Data_Science_Tr
    - Inspect for missing values, irregular values
    - Fill in missing values via interpolation
    - Handle outliers
-   - Normalize and scale values
 
 2. Data Analysis
    - Time series plots to see the trend in anomaly temprature values
@@ -42,10 +41,11 @@ The DataSet can be found here: (https://github.com/abelm19/Oeson_Data_Science_Tr
    - Develop a time series model such as Facebook Prophet for predicting future monthly temprature anomalies
      
 4. Model evaluation
-   - Evaluating the model using RMSE by predicting what the dataset already has
+   - Evaluating the model using RMSE by predicting a chronological test set(by using chronological train/test splits)
      
 5. Deployment
-   - Deployment of the project on user-friendly streamlit web-app
+   - Deployment of the project on user-friendly streamlit web-app.
+   - Users can select the year and month and the model can make predictions.
 
 ## Results
 
@@ -70,9 +70,6 @@ Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
-
-## Deployment
-- The trained model is deployment in an interactive user-friendly Streamlit web-app @ (https://data-science-intern-code-capstone4.streamlit.app/)
 
 ## Limitations
 - Limited data scope only 1880 - 2024
